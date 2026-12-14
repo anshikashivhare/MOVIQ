@@ -1,0 +1,13 @@
+experiment,model,split,mae,rmse,r2
+Exp A: Strict Pre-trip,Physics ETA Baseline,val,3.7885,6.0917,0.735
+Exp A: Strict Pre-trip,Physics ETA Baseline,test,3.8505,6.2991,0.7185
+Exp A: Strict Pre-trip,Linear Regression,val,3.249,4.6482,0.8457
+Exp A: Strict Pre-trip,Linear Regression,test,3.2877,4.8907,0.8303
+Exp A: Strict Pre-trip,Random Forest Regressor,val,2.4389,3.8147,0.8961
+Exp A: Strict Pre-trip,Random Forest Regressor,test,2.4593,4.0056,0.8862
+Exp B: Telemetry-assisted,Physics ETA Baseline,val,0.8959,1.2976,0.988
+Exp B: Telemetry-assisted,Physics ETA Baseline,test,0.8725,1.147,0.9907
+Exp B: Telemetry-assisted,Linear Regression,val,2.8541,4.1715,0.8757
+Exp B: Telemetry-assisted,Linear Regression,test,2.9011,4.4044,0.8624
+Exp B: Telemetry-assisted,Random Forest Regressor,val,0.8535,1.0935,0.9915
+Exp B: Telemetry-assisted,Random Forest Regressor,test,0.8447,1.0826,0.9917

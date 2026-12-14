@@ -1,0 +1,7 @@
+model,split,mae,rmse,r2
+Group Mean Baseline,val,4.7873,7.4615,0.792
+Group Mean Baseline,test,4.8554,7.8364,0.7785
+Linear Regression,val,5.9746,7.7605,0.7749
+Linear Regression,test,5.9943,7.9673,0.771
+Random Forest Regressor,val,4.3168,5.7634,0.8759
+Random Forest Regressor,test,4.4244,6.0553,0.8677

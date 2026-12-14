@@ -92,7 +92,8 @@ data/external/*
 !data/processed/.gitkeep
 !data/external/.gitkeep
 !data/README.md
-*.csv
+*.zip
+data/**/*.csv
 *.tsv
 *.parquet
 *.feather

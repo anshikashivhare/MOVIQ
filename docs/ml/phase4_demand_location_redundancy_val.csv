@@ -1,0 +1,5 @@
+location_features,feature_dim,model,split,mae,rmse,r2
+stop_id only,55,Linear Regression,val,5.9746,7.7605,0.7749
+stop_id only,55,Random Forest Regressor,val,4.3168,5.7634,0.8759
+stop_id + area_label,71,Linear Regression,val,5.9746,7.7605,0.7749
+stop_id + area_label,71,Random Forest Regressor,val,4.2395,5.6213,0.8819
