@@ -1,0 +1,40 @@
+# MOVIQ Monorepo Container Orchestration (Placeholder)
+# Service definitions will be finalized as backend, database, and frontend modules are implemented.
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: moviq-postgis
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-moviq}
+      POSTGRES_USER: ${POSTGRES_USER:-your_db_user}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-your_db_password}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - moviq_pgdata:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: ./backend
+    container_name: moviq-backend
+    env_file:
+      - .env
+    ports:
+      - "${API_PORT:-8000}:8000"
+    depends_on:
+      - db
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: moviq-frontend
+    env_file:
+      - .env
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+
+volumes:
+  moviq_pgdata:

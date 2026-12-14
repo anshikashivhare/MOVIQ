@@ -1,0 +1,12 @@
+{
+  "name": "moviq-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Next.js App Router frontend for MOVIQ - AI-Powered Unified Multimodal Urban Mobility Platform",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  }
+}

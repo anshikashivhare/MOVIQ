@@ -1,0 +1,23 @@
+# MOVIQ Backend Dependencies
+# Planned core stack (to be pinned as modules are implemented):
+#
+# Web & API:
+# fastapi
+# pydantic
+# uvicorn
+#
+# Database & Geospatial Storage:
+# psycopg2-binary
+# sqlalchemy
+# geoalchemy2
+#
+# Machine Learning & Data:
+# pandas
+# numpy
+# scikit-learn
+# xgboost
+#
+# Routing & Geospatial Analysis:
+# networkx
+# geopandas
+# shapely
