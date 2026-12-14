@@ -1,0 +1,15 @@
+experiment,stage,feature_set,n_features,config_name,n_estimators,max_depth,min_samples_split,min_samples_leaf,max_features,train_mae,val_mae,val_rmse,val_r2,mae_gap_val_minus_train
+Passenger Demand,reference_baseline,regime_weekend_stop,3,Group Mean Baseline,-,-,-,-,-,,4.7873,7.4615,0.792,
+Passenger Demand,feature_ablation,stop_id_only,55,rf_default_100,100,None,2,1,1.0,1.5766,4.3168,5.7634,0.8759,2.7402
+Passenger Demand,feature_ablation,stop_id+area_label,71,rf_default_100,100,None,2,1,1.0,1.5578,4.2395,5.6213,0.8819,2.6817
+Passenger Demand,feature_ablation,stop_id+interactions,57,rf_default_100,100,None,2,1,1.0,1.5775,4.321,5.7717,0.8755,2.7435
+Passenger Demand,feature_ablation,stop_id+area_label+interactions,73,rf_default_100,100,None,2,1,1.0,1.5571,4.2385,5.6143,0.8822,2.6814
+Passenger Demand,hp_tuning,stop_id+area_label+interactions,73,rf_200_default,200,None,2,1,1.0,1.5496,4.2324,5.5996,0.8828,2.6828
+Passenger Demand,hp_tuning,stop_id+area_label+interactions,73,rf_200_d14_l4,200,14,5,4,1.0,3.3582,4.0793,5.4071,0.8907,0.7211
+Passenger Demand,hp_tuning,stop_id+area_label+interactions,73,rf_200_d18_l3,200,18,4,3,1.0,2.9629,4.1314,5.4582,0.8887,1.1685
+Passenger Demand,hp_tuning,stop_id+area_label+interactions,73,rf_200_d22_l3_f07,200,22,4,3,0.7,2.8945,4.1324,5.459,0.8886,1.2379
+Passenger Demand,hp_tuning,stop_id+area_label+interactions,73,rf_250_d16_l4_f06,250,16,5,4,0.6,3.3593,4.0852,5.4209,0.8902,0.7259
+Passenger Demand,hp_tuning,stop_id+area_label+interactions,73,rf_250_d20_l5_f05,250,20,6,5,0.5,3.3852,4.101,5.4641,0.8884,0.7158
+Passenger Demand,hp_tuning,stop_id+area_label+interactions,73,rf_300_d18_l4_f05,300,18,4,4,0.5,3.3335,4.0926,5.4345,0.8896,0.7591
+Passenger Demand,hp_tuning,stop_id+area_label+interactions,73,rf_300_none_l3_f05,300,None,4,3,0.5,2.7945,4.1341,5.4822,0.8877,1.3396
+Passenger Demand,hp_tuning,stop_id+area_label+interactions,73,rf_250_d24_l4_sqrt,250,24,4,4,sqrt,3.6385,4.1634,5.6719,0.8798,0.5249

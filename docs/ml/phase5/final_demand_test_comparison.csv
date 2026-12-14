@@ -1,0 +1,5 @@
+experiment,stage,model,feature_set,n_test,test_mae,test_rmse,test_r2,test_median_ae,test_p95_ae,test_mean_signed_error,mae_imp_vs_p4_rf_abs,mae_imp_vs_p4_rf_pct
+Passenger Demand,Phase 4 Baseline,Group Mean Baseline,regime_weekend_stop (3),2698,4.8554,7.8364,0.7785,3.3933,13.2079,0.3072,0.0,0.0
+Passenger Demand,Phase 4 Baseline,Linear Regression,stop_id_only (55),2698,5.9943,7.9673,0.771,4.8105,15.1642,-0.0121,0.0,0.0
+Passenger Demand,Phase 4 Baseline,Random Forest (rf_default_100),stop_id_only (55),2698,4.4244,6.0553,0.8677,3.47,11.8715,0.0399,0.0,0.0
+Passenger Demand,Phase 5 Selected,Random Forest (rf_200_d14_l4),stop_id+area_label (71),2698,4.2204,5.7714,0.8798,3.2695,11.3368,0.087,0.204,4.61

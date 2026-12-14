@@ -46,3 +46,31 @@ def get_eta_feature_columns(include_telemetry_speed: bool) -> tuple[list[str], l
     if include_telemetry_speed:
         num_cols.extend(ETA_TELEMETRY_EXTRA_COLS)
     return num_cols, list(ETA_CATEGORICAL_COLS)
+
+
+def add_eta_interaction_features(
+    df: pd.DataFrame,
+    include_dist_x_traffic: bool = False,
+    include_dist_x_road: bool = False,
+    include_peak_x_traffic: bool = False,
+) -> tuple[pd.DataFrame, list[str]]:
+    """Add controlled pre-trip interaction features and return (df_copy, added_col_names)."""
+    out = df.copy()
+    added: list[str] = []
+
+    if include_dist_x_traffic:
+        out["distance_x_traffic"] = out["distance_to_next_stop_km"].astype(float) * out["traffic_index_0_1"].astype(float)
+        added.append("distance_x_traffic")
+
+    if include_dist_x_road:
+        dist = out["distance_to_next_stop_km"].astype(float)
+        for road_val in ("arterial", "collector", "local"):
+            col = f"distance_x_{road_val}"
+            out[col] = dist * (out["road_type"] == road_val).astype(float)
+            added.append(col)
+
+    if include_peak_x_traffic:
+        out["peak_x_traffic"] = out["is_peak_hour"].astype(float) * out["traffic_index_0_1"].astype(float)
+        added.append("peak_x_traffic")
+
+    return out, added

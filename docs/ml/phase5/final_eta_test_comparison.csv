@@ -1,0 +1,9 @@
+experiment,stage,model,feature_set,n_test,test_mae,test_rmse,test_r2,test_median_ae,test_p95_ae,test_mean_signed_error,mae_imp_vs_p4_rf_abs,mae_imp_vs_p4_rf_pct
+Exp A: Strict Pre-trip,Phase 4 Baseline,Physics ETA Baseline,road_type_mean_speed,3600,3.8505,6.2991,0.7185,2.2426,12.3149,1.7344,0.0,0.0
+Exp A: Strict Pre-trip,Phase 4 Baseline,Linear Regression,base (26),3600,3.2877,4.8907,0.8303,2.4083,8.5527,0.0803,0.0,0.0
+Exp A: Strict Pre-trip,Phase 4 Baseline,Random Forest (rf_default_100),base (26),3600,2.4593,4.0056,0.8862,1.4868,8.1549,-0.0411,0.0,0.0
+Exp A: Strict Pre-trip,Phase 5 Selected,Random Forest (rf_200_d16_l4_f07),base+all_interactions (31),3600,2.3721,3.9039,0.8919,1.4433,7.8918,0.0285,0.0872,3.55
+Exp B: Telemetry-assisted,Phase 4 Benchmark,Physics ETA Baseline,telemetry_formula (4),3600,0.8725,1.147,0.9907,0.7281,2.1483,0.5386,0.0,0.0
+Exp B: Telemetry-assisted,Phase 4 Baseline,Linear Regression,base+telemetry (27),3600,2.9011,4.4044,0.8624,2.1366,8.0238,0.0952,0.0,0.0
+Exp B: Telemetry-assisted,Phase 4 Baseline,Random Forest (rf_default_100),base+telemetry (27),3600,0.8447,1.0826,0.9917,0.6944,2.1137,0.0308,0.0,0.0
+Exp B: Telemetry-assisted,Phase 5 Selected,Random Forest (rf_300_none_l2_f09),base+telemetry (27),3600,0.8374,1.072,0.9918,0.6885,2.1123,0.0305,0.0073,0.86

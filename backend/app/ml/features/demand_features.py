@@ -48,3 +48,23 @@ def get_demand_feature_columns(include_area_label: bool = False) -> tuple[list[s
     if include_area_label:
         cat_cols.append("area_label")
     return list(DEMAND_NUMERIC_COLS), cat_cols
+
+
+def add_demand_interaction_features(
+    df: pd.DataFrame,
+    include_peak_x_weekend: bool = False,
+    include_event_x_peak: bool = False,
+) -> tuple[pd.DataFrame, list[str]]:
+    """Add controlled demand interaction features and return (df_copy, added_col_names)."""
+    out = df.copy()
+    added: list[str] = []
+
+    if include_peak_x_weekend:
+        out["peak_x_weekend"] = out["is_peak_hour"].astype(float) * out["is_weekend"].astype(float)
+        added.append("peak_x_weekend")
+
+    if include_event_x_peak:
+        out["event_x_peak"] = out["special_event_flag"].astype(float) * out["is_peak_hour"].astype(float)
+        added.append("event_x_peak")
+
+    return out, added

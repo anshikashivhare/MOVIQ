@@ -1,0 +1,24 @@
+experiment,stage,feature_set,n_features,config_name,n_estimators,max_depth,min_samples_split,min_samples_leaf,max_features,train_mae,val_mae,val_rmse,val_r2,mae_gap_val_minus_train
+Exp A: Strict Pre-trip,feature_ablation,base,26,rf_default_100,100,None,2,1,1.0,0.9018,2.4389,3.8147,0.8961,1.5371
+Exp A: Strict Pre-trip,feature_ablation,base+dist_x_traffic,27,rf_default_100,100,None,2,1,1.0,0.8994,2.4116,3.7515,0.8995,1.5122
+Exp A: Strict Pre-trip,feature_ablation,base+dist_x_road,29,rf_default_100,100,None,2,1,1.0,0.901,2.443,3.817,0.8959,1.542
+Exp A: Strict Pre-trip,feature_ablation,base+peak_x_traffic,27,rf_default_100,100,None,2,1,1.0,0.9025,2.4471,3.8235,0.8956,1.5446
+Exp A: Strict Pre-trip,feature_ablation,base+all_interactions,31,rf_default_100,100,None,2,1,1.0,0.9009,2.4075,3.7386,0.9002,1.5066
+Exp A: Strict Pre-trip,hp_tuning,base+all_interactions,31,rf_200_default,200,None,2,1,1.0,0.8904,2.393,3.7233,0.901,1.5026
+Exp A: Strict Pre-trip,hp_tuning,base+all_interactions,31,rf_200_d12_l4,200,12,5,4,1.0,1.7066,2.3949,3.7033,0.902,0.6883
+Exp A: Strict Pre-trip,hp_tuning,base+all_interactions,31,rf_200_d14_l3,200,14,4,3,1.0,1.4343,2.3831,3.7038,0.902,0.9488
+Exp A: Strict Pre-trip,hp_tuning,base+all_interactions,31,rf_200_d16_l2,200,16,4,2,1.0,1.166,2.3858,3.7161,0.9014,1.2198
+Exp A: Strict Pre-trip,hp_tuning,base+all_interactions,31,rf_200_d16_l4_f07,200,16,5,4,0.7,1.4976,2.3772,3.6858,0.903,0.8796
+Exp A: Strict Pre-trip,hp_tuning,base+all_interactions,31,rf_200_d12_l5_f08,200,12,6,5,0.8,1.7809,2.39,3.6903,0.9027,0.6091
+Exp A: Strict Pre-trip,hp_tuning,base+all_interactions,31,rf_250_d10_l5_f08,250,10,6,5,0.8,1.9848,2.4155,3.7049,0.902,0.4307
+Exp A: Strict Pre-trip,hp_tuning,base+all_interactions,31,rf_300_d14_l5_f07,300,14,5,5,0.7,1.6705,2.3809,3.6948,0.9025,0.7104
+Exp A: Strict Pre-trip,hp_tuning,base+all_interactions,31,rf_200_d18_l4_sqrt,200,18,4,4,sqrt,1.7439,2.3959,3.7146,0.9014,0.652
+Exp B: Telemetry-assisted,reference_baseline,physics_formula,4,Physics ETA Baseline,-,-,-,-,-,,0.8959,1.2976,0.988,
+Exp B: Telemetry-assisted,baseline,base+telemetry_speed,27,rf_default_100,100,None,2,1,1.0,0.3199,0.8535,1.0935,0.9915,0.5336
+Exp B: Telemetry-assisted,hp_tuning,base+telemetry_speed,27,rf_200_default,200,None,2,1,1.0,0.3164,0.8531,1.091,0.9915,0.5367
+Exp B: Telemetry-assisted,hp_tuning,base+telemetry_speed,27,rf_200_d18_l2,200,18,2,2,1.0,0.3674,0.8508,1.0892,0.9915,0.4834
+Exp B: Telemetry-assisted,hp_tuning,base+telemetry_speed,27,rf_200_d22_l2,200,22,4,2,1.0,0.3655,0.8509,1.0892,0.9915,0.4854
+Exp B: Telemetry-assisted,hp_tuning,base+telemetry_speed,27,rf_200_d16_l3_f08,200,16,4,3,0.8,0.4524,0.8573,1.0969,0.9914,0.4049
+Exp B: Telemetry-assisted,hp_tuning,base+telemetry_speed,27,rf_300_d20_l2_f08,300,20,4,2,0.8,0.3715,0.8522,1.0892,0.9915,0.4807
+Exp B: Telemetry-assisted,hp_tuning,base+telemetry_speed,27,rf_200_d14_l4_f07,200,14,5,4,0.7,0.5413,0.8727,1.1205,0.991,0.3314
+Exp B: Telemetry-assisted,hp_tuning,base+telemetry_speed,27,rf_300_none_l2_f09,300,None,2,2,0.9,0.3668,0.85,1.0872,0.9916,0.4832
