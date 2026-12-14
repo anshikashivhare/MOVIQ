@@ -1,23 +1,20 @@
 # MOVIQ Backend Dependencies
-# Planned core stack (to be pinned as modules are implemented):
-#
-# Web & API:
-# fastapi
-# pydantic
-# uvicorn
-#
-# Database & Geospatial Storage:
+# Pinned runtime and test dependencies for Phase 6 pure-Python ML inference and verification.
+
+# Machine Learning & Data
+joblib==1.4.2
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.1.3
+
+# Testing
+pytest==8.3.4
+
+# Planned Future Stack (not yet active in Phase 6 ML-only scope):
 # psycopg2-binary
 # sqlalchemy
 # geoalchemy2
-#
-# Machine Learning & Data:
-# pandas
-# numpy
-# scikit-learn
-# xgboost
-#
-# Routing & Geospatial Analysis:
 # networkx
 # geopandas
 # shapely
+# xgboost
